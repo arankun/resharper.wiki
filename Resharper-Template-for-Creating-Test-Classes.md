@@ -5,8 +5,8 @@ In order to speed up creating tests for our classes, we can create a template in
 3. Enter description in text box to name our template.
 4. Copy paste code below:
 
-using System;
-using Microsoft.VisualStudio.TestTools.UnitTesting;
+`using System;`
+`using Microsoft.VisualStudio.TestTools.UnitTesting;`
 
 `namespace $NAMESPACE$`
 `{`
