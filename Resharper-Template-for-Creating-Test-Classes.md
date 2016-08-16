@@ -21,12 +21,12 @@ namespace $NAMESPACE$
             _testContext = testContext;
         }
 		
-		[TestMethod]
-		public void Test1()
+	[TestMethod]
+	public void Test1()
         {
 		
-		}
 	}
+    }
 }
 
 
