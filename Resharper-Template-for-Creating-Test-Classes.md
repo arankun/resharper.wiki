@@ -4,6 +4,9 @@ In order to speed up creating tests for our classes, we can create a template in
 2. In templates explorer, click the `New Template` icon
 3. Enter description in text box to name our template.
 4. Copy paste code below:
+5. Edit the parameters for the following:
+   * `$NAMESPACE$` - select `Default namespace for current file`
+   * `$CLASS$` - select `Current file name without extension`
 
 ```
 using System;
@@ -31,6 +34,3 @@ namespace $NAMESPACE$
 }
 ```
 
-5. Edit the parameters for the following:
-   * `$NAMESPACE$` - select `Default namespace for current file`
-   * `$CLASS$` - select `Current file name without extension`
