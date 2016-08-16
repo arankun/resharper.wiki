@@ -30,6 +30,7 @@ namespace $NAMESPACE$
 	}
 }
 ```
+
 5. Edit the parameters for the following:
    * `$NAMESPACE$` - select `Default namespace for current file`
    * `$CLASS$` - select `Current file name without extension`
