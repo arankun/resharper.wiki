@@ -5,29 +5,29 @@ In order to speed up creating tests for our classes, we can create a template in
 3. Enter description in text box to name our template.
 4. Copy paste code below:
 
-using System;
-using Microsoft.VisualStudio.TestTools.UnitTesting;
+	using System;
+	using Microsoft.VisualStudio.TestTools.UnitTesting;
 
-namespace $NAMESPACE$
-{
-    [TestClass]
-    public class $CLASS$
-    {
-        private static TestContext _testContext;
+	namespace $NAMESPACE$
+	{
+		[TestClass]
+		public class $CLASS$
+		{
+			private static TestContext _testContext;
 
-        [ClassInitialize]
-        public static void SetupTests(TestContext testContext)
-        {
-            _testContext = testContext;
-        }
+			[ClassInitialize]
+			public static void SetupTests(TestContext testContext)
+			{
+				_testContext = testContext;
+			}
 		
-	[TestMethod]
-	public void Test1()
-        {
+			[TestMethod]
+			public void Test1()
+			{
 		
+			}
+		}
 	}
-    }
-}
 
 
 5. Edit the parameters for the following:
